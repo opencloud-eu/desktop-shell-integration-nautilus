@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 # we need at least one language for GNUInstallDirs
-project(desktop-shell-integration-nautilus VERSION 1.0.0 LANGUAGES C)
+project(desktop-shell-integration-nautilus VERSION 1.0.0 LANGUAGES NONE)
 
 option(REQUIRE_OPENCLOUD_RESOURCES "We depend on the OpenCloud resources, if your distribution does provide alternative icons you can disable this requirement" ON)
 
